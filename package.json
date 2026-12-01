@@ -17,7 +17,7 @@
     "marked": "^4.3.0",
     "marked-terminal": "^4.2.0",
     "open": "^10.2.0",
-    "proxy-agent": "^6.5.0",
+    "proxy-agent": "^8.0.3",
     "semver": "^7.8.1",
     "which": "^4"
   },
