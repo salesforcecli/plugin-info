@@ -1,3 +1,9 @@
+## [4.0.33](https://github.com/salesforcecli/plugin-info/compare/4.0.32...4.0.33) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump @jsforce/jsforce-node from 3.13.1 to 3.13.4 ([8e49b89](https://github.com/salesforcecli/plugin-info/commit/8e49b89df9fd377750ba454c35af5476d6dca865))
+
 ## [4.0.32](https://github.com/salesforcecli/plugin-info/compare/4.0.31...4.0.32) (2026-12-06)
 
 ### Bug Fixes
