@@ -1,3 +1,9 @@
+## [4.0.36](https://github.com/salesforcecli/plugin-info/compare/4.0.35...4.0.36) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([c163d7b](https://github.com/salesforcecli/plugin-info/commit/c163d7b65e49de30a2873fee417a2deb24adc284))
+
 ## [4.0.35](https://github.com/salesforcecli/plugin-info/compare/4.0.34...4.0.35) (2026-12-13)
 
 ### Bug Fixes
