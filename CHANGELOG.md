@@ -1,3 +1,9 @@
+## [4.0.37](https://github.com/salesforcecli/plugin-info/compare/4.0.36...4.0.37) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([51db438](https://github.com/salesforcecli/plugin-info/commit/51db4380abb63f49db12f188ccfb2ce2753ce9ef))
+
 ## [4.0.36](https://github.com/salesforcecli/plugin-info/compare/4.0.35...4.0.36) (2026-12-20)
 
 ### Bug Fixes
