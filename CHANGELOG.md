@@ -1,3 +1,9 @@
+## [4.0.38](https://github.com/salesforcecli/plugin-info/compare/4.0.37...4.0.38) (2026-12-27)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.17 to 5.1.18 ([6942509](https://github.com/salesforcecli/plugin-info/commit/69425094720a5c1f81b8df084d666beb5fccf539))
+
 ## [4.0.37](https://github.com/salesforcecli/plugin-info/compare/4.0.36...4.0.37) (2026-12-22)
 
 ### Bug Fixes
