@@ -1,3 +1,9 @@
+## [4.0.41](https://github.com/salesforcecli/plugin-info/compare/4.0.40...4.0.41) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([7646ca3](https://github.com/salesforcecli/plugin-info/commit/7646ca3fc25c1aca101c8afcdd9f4f4e37928e5d))
+
 ## [4.0.40](https://github.com/salesforcecli/plugin-info/compare/4.0.39...4.0.40) (2027-01-01)
 
 ### Bug Fixes
